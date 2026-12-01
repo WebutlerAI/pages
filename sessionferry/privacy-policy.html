@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SessionFerry — Privacy Policy</title>
+<style>
+  :root {
+    --text: #1f2937;
+    --muted: #6b7280;
+    --line: #e5e7eb;
+    --bg: #ffffff;
+    --accent: #2563eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f9fafb;
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+    background: var(--bg);
+  }
+  h1 { font-size: 1.9rem; margin: 0 0 8px; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 32px; }
+  h2 { font-size: 1.25rem; margin-top: 36px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  p, li { font-size: 0.98rem; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .note {
+    background: #eff6ff;
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin: 20px 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.95rem; }
+  th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+  th { background: #f3f4f6; }
+  .contact { color: var(--accent); }
+  footer { margin-top: 48px; color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <h1>Privacy Policy for SessionFerry</h1>
+  <p class="updated">Last updated: December 1, 2026</p>
+
+  <p>
+    SessionFerry ("the extension") is a browser extension that helps users copy, transfer,
+    back up, restore, keep alive, and cleanly remove the login session of a specific website
+    between browsers or devices. This policy explains what data the extension accesses, how it
+    is handled, and what is <strong>not</strong> collected or transmitted.
+  </p>
+
+  <div class="note">
+    <strong>Core principle:</strong> SessionFerry processes your website session data
+    <strong>locally on your own browser</strong>. The extension does not upload, transmit, sell,
+    or share your session data with the developer or any third party.
+  </div>
+
+  <h2>1. What data the extension accesses</h2>
+  <p>
+    To perform its session-management features, the extension may read and modify the following
+    data of the website you explicitly act on. All of it stays on your device:
+  </p>
+  <ul>
+    <li><strong>Cookies</strong> for the target website, including session and login cookies,
+      used to copy, restore, or clear that site's logged-in state.</li>
+    <li><strong>Local and session storage</strong> (localStorage / sessionStorage) of the target
+      website, read and written together with the session when copying or restoring login state.</li>
+    <li><strong>Session share codes / imported session content</strong> placed on the clipboard
+      or loaded from a local file, used to transfer or restore a login state.</li>
+    <li><strong>Local backups (archives)</strong> of sessions, stored in the browser's local
+      extension storage before a paste/import operation, so a session can be restored if needed.
+      Local backups expire automatically 30 minutes after they are created.</li>
+    <li><strong>Your keep-session rules and clear-data settings</strong>, stored locally so the
+      extension remembers your preferences.</li>
+  </ul>
+
+  <h2>2. Data collection, transmission and sharing</h2>
+  <p>The extension does <strong>not</strong> do any of the following:</p>
+  <ul>
+    <li>Collect personal identifiable information such as your name, address, email address,
+      phone number, or identification number.</li>
+    <li>Collect financial or payment information, health information, authentication credentials
+      you type elsewhere, or personal communications.</li>
+    <li>Read or report your physical location, IP address, or full browsing history.</li>
+    <li>Track your activity such as clicks, mouse position, scroll, or keystrokes.</li>
+    <li>Send your cookies, local storage, session codes, or backups to any developer-owned or
+      third-party server.</li>
+    <li>Use third-party analytics, advertising, tracking, or telemetry SDKs.</li>
+    <li>Sell or rent your data, or share it with third parties for their own purposes.</li>
+  </ul>
+
+  <h2>3. How data is stored and removed</h2>
+  <ul>
+    <li>All session data, backups, and preferences are stored only in the local extension storage
+      of your browser (<code>chrome.storage.local</code>) and in the cookies/storage of the website
+      itself. Nothing is stored on a remote server operated by the developer.</li>
+    <li>Local session backups are temporary and expire 30 minutes after creation.</li>
+    <li>You can remove the extension's locally stored data at any time by clearing the relevant
+      website data through the extension's <em>Clear Session / Clear Browser Data</em> feature, or
+      by uninstalling the extension.</li>
+  </ul>
+
+  <h2>4. Network requests</h2>
+  <p>
+    The extension does not communicate with a developer backend. The only outbound requests the
+    extension may make are <strong>first-party requests to the website you chose to keep logged
+    in</strong>: when the Keep Session feature is enabled, the extension periodically refreshes
+    that website in the background to preserve its login state. These requests go directly to the
+    website's own servers using your normal browser session; they are not routed through, and do
+    not expose your session to, the extension developer.
+  </p>
+
+  <h2>5. Permissions used</h2>
+  <table>
+    <thead>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>activeTab</td><td>Access the current tab when you trigger an action, to read/write that site's session.</td></tr>
+      <tr><td>storage</td><td>Hold pending session data, local backups, and your settings on the device.</td></tr>
+      <tr><td>cookies</td><td>Read, write, and remove the target site's login cookies.</td></tr>
+      <tr><td>clipboardRead / clipboardWrite</td><td>Read the pasted session share code and write the exported session code to the clipboard for transfer.</td></tr>
+      <tr><td>contextMenus</td><td>Provide right-click entries for Copy Session, Paste Session, and Keep Session.</td></tr>
+      <tr><td>browsingData</td><td>Remove a selected site's login traces (cookies, cache, local storage, IndexedDB, etc.).</td></tr>
+      <tr><td>alarms</td><td>Schedule the periodic refresh used by the Keep Session feature.</td></tr>
+      <tr><td>scripting</td><td>Read/write the active tab's local storage and run the keep-alive probe inside the page.</td></tr>
+      <tr><td>Host access to all URLs</td><td>Session sharing, cleanup, and keep-alive can apply to whichever website you are logged into; the extension only acts on the site you explicitly choose.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>6. Third-party services</h2>
+  <p>
+    The extension does not integrate with third-party analytics, advertising, or account services.
+    Any website you interact with through the extension remains governed by that website's own
+    privacy policy.
+  </p>
+
+  <h2>7. Children's privacy</h2>
+  <p>
+    The extension is not directed to children under the age of 13, and it does not knowingly
+    collect personal information from children. If you believe a child has provided personal
+    information through the extension, please contact us so it can be removed.
+  </p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>
+    We may update this policy from time to time. When we do, we will revise the "Last updated"
+    date at the top of this page. Material changes will be reflected in the extension's store
+    listing.
+  </p>
+
+  <h2>9. Contact</h2>
+  <p>
+    If you have any questions, suggestions, or concerns about this policy or the extension,
+    contact us at: <span class="contact">webutler.ai@hotmail.com</span>.
+  </p>
+
+  <footer>
+    SessionFerry — session sharing, transfer, backup, keep-alive and cleanup, processed locally on your browser.
+  </footer>
+
+</div>
+</body>
+</html>
